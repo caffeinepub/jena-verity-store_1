@@ -1,0 +1,74 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  src: url("/assets/fonts/PlusJakartaSans.woff2") format("woff2");
+  font-weight: 200 700;
+  font-display: swap;
+}
+
+@layer base {
+  :root {
+    --radius: 0.5rem;
+    /* Page background: #F5F7FA */
+    --background: 0.975 0.007 240;
+    /* Card/surface: #FFFFFF */
+    --card: 1 0 0;
+    --card-foreground: 0.163 0.013 260;
+    --popover: 1 0 0;
+    --popover-foreground: 0.163 0.013 260;
+    /* Primary text: #111827 */
+    --foreground: 0.163 0.013 260;
+    /* Primary brand blue: #2D6CDF */
+    --primary: 0.52 0.195 258;
+    --primary-foreground: 1 0 0;
+    /* Secondary: light gray */
+    --secondary: 0.96 0.006 240;
+    --secondary-foreground: 0.163 0.013 260;
+    /* Muted: #6B7280 */
+    --muted: 0.96 0.006 240;
+    --muted-foreground: 0.525 0.009 260;
+    /* Accent */
+    --accent: 0.945 0.015 240;
+    --accent-foreground: 0.52 0.195 258;
+    /* Destructive: #DC2626 */
+    --destructive: 0.55 0.215 27;
+    --destructive-foreground: 1 0 0;
+    /* Borders: #E5E7EB */
+    --border: 0.925 0.006 260;
+    --input: 0.925 0.006 260;
+    --ring: 0.52 0.195 258;
+    /* Status colors */
+    --success: 0.58 0.16 162;
+    --success-bg: 0.958 0.04 162;
+    --warning: 0.655 0.165 60;
+    --warning-bg: 0.975 0.05 80;
+    --error: 0.55 0.215 27;
+    --error-bg: 0.96 0.05 27;
+    /* Charts */
+    --chart-1: 0.52 0.195 258;
+    --chart-2: 0.58 0.16 162;
+    --chart-3: 0.655 0.165 60;
+    --chart-4: 0.55 0.215 27;
+    --chart-5: 0.62 0.15 290;
+    /* Sidebar: #F2F6FA */
+    --sidebar: 0.97 0.012 240;
+    --sidebar-foreground: 0.163 0.013 260;
+    --sidebar-primary: 0.52 0.195 258;
+    --sidebar-primary-foreground: 1 0 0;
+    --sidebar-accent: 0.94 0.025 240;
+    --sidebar-accent-foreground: 0.52 0.195 258;
+    --sidebar-border: 0.915 0.008 240;
+    --sidebar-ring: 0.52 0.195 258;
+  }
+
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  }
+}
